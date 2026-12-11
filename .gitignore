@@ -1,0 +1,9 @@
+# MATLAB autosave and editor files
+*.asv
+*.m~
+
+# Generated output
+figs/
+tables/
+logs/
+data/
